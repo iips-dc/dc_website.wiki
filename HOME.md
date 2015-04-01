@@ -1,0 +1,38 @@
+Welcome to the dc_website wiki!
+
+
+![](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/blob/master/documentation.png)
+
+# **Overview**
+
+[About DC-MIS](#about-dc-mis) | [Specifications](#specifications) | [Functionalities](#functionalities)
+-------------------------------------------------------------------------------------------------------
+
+
+## ABOUT DC-MIS
+
+The D.C. Management Information System of IIPS is a web application  to speed up the process of managing development center in this educational institute . 
+
+The main objective of this project is to provide the solution for a non-profitable organization which provides a base to carry out academic experiments, to introduce new trends and technologies and involves a good practice to groom their students as an IT professionals in all aspects .
+
+## SPECIFICATIONS
+**Backend  **
+Platform for database: Oracle 8i  
+database language: MySQL  
+**Frontend  ** 
+Platform: Sublime text editor   
+Language used: PHP   
+
+
+## FUNCTIONALITIES
+* Used to maintain and manage the information of the Development Center.
+* Helps the user to easily access the information.
+* System is secure.
+* Platform independent
+* Quick responsive website
+
+
+
+
+
+
