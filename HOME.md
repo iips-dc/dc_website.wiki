@@ -5,7 +5,7 @@ Welcome to the dc_website wiki!
 
 # **Overview**
 
-[About DC-MIS](#about-dc-mis) | [Specifications](#specifications) | [Functionalities](#functionalities) | [Release Notes](#release-notes)
+[About DC-MIS](#about-dc-mis) | [Specifications](#specifications) | [Functionalities](#functionalities) | [Release Notes](#release-notes) | [Change Log](#change-log)
 -------------------------------------------------------------------------------------------------------
 
 
