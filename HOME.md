@@ -39,7 +39,7 @@ Pre-beta version
 ##CHANGE LOG
 Initial release  
 See commit log :  
-[Himanshi](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/commits/master)
+[Himanshi](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/commits/master)  
 [Amarpreet](https://github.com/amarpreetjethra/Mtech-Project-6th-Sem-/commits/master)
 
 
