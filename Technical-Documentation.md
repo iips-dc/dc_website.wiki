@@ -1,2 +1,2 @@
 All of the official documents are listed below:
-[a link](https://github.com/amarpreetjethra/Mtech-Project-6th-Sem-/blob/master/SDD/SDD%20Template.docx)
+[SRS](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/releases/tag/v1.0.0/MIS_SRS.docx)
