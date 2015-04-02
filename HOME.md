@@ -32,13 +32,14 @@ Language used: PHP
 * Quick responsive website
 
 
-## Release Notes
+## RELEASE NOTES
 v1.0.0   
 Pre-beta version
 
-##Change Log
+##CHANGE LOG
 Initial release  
-See commit log 
+See commit log :  
+[himanshi](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/commits/master)
 
 
 
