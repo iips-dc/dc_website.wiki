@@ -1,2 +1,2 @@
 All of the official documents are listed below:  
-[SRS](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/releases/download/v1.0.0/SoftwareRequirementSpecification)
+[SRS](https://github.com/himanshinigam09/E-documentation-of-DC-MIS/releases/download/v1.0.0/SoftwareRequirementSpecification.docx)
