@@ -5,7 +5,7 @@ Welcome to the dc_website wiki!
 
 # **Overview**
 
-[About DC-MIS](#about-dc-mis) | [Specifications](#specifications) | [Functionalities](#functionalities)
+[About DC-MIS](#about-dc-mis) | [Specifications](#specifications) | [Functionalities](#functionalities) | [Release Notes](#release-notes)
 -------------------------------------------------------------------------------------------------------
 
 
@@ -30,6 +30,19 @@ Language used: PHP
 * System is secure.
 * Platform independent
 * Quick responsive website
+
+
+## Release Notes
+v1.0.0   
+Pre-beta version
+
+##Change Log
+Initial release  
+See commit log 
+
+
+
+
 
 
 
