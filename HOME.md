@@ -1,11 +1,12 @@
 Welcome to the dc_website wiki!
 
-![doc](https://cloud.githubusercontent.com/assets/7700170/6980559/6916d2d6-da11-11e4-8cd7-ac54d70302a7.png)             
+![doc](https://cloud.githubusercontent.com/assets/7700170/6980559/6916d2d6-da11-11e4-8cd7-ac54d70302a7.png)   
+          
 
 
 
 
-
+The D.C. Management Information System of IIPS is a web application  to speed up the process of managing development center in this educational institute . 
 
 
 
