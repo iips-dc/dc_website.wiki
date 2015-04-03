@@ -1,4 +1,4 @@
-This page explains the concept of Free Software(Open Source) knowledge which is created by the community, for the community, without being driven by commercial interests.Some popular open source softwares are explained [here](http://iips.edu.in/dc_website/open_source.php).  
+This page explains the concept of Free Software(Open Source) knowledge which is created by the community, for the community, without being driven by commercial interests.Some popular open source softwares are explained [here](http://iips.edu.in/dc_website/open_source.php).                           
 
 
                                                                                                                    
