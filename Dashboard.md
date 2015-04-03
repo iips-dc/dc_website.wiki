@@ -6,10 +6,13 @@ The dashboard can be viewed only after signing in.
 ![dashboard1](https://cloud.githubusercontent.com/assets/7700170/6969537/0b2bea3c-d98d-11e4-8fc8-00048b348c27.png)
 
 ## Subpages Of Dashboard
-1. **Knowledge Center**
+1. **Knowledge Center**  
+The Center for sharing IT knowledge about the latest technologies.  
 ![knowledge center](https://cloud.githubusercontent.com/assets/7700170/6969553/358d9b2c-d98d-11e4-8b77-6714e17fade6.png)
 
-2. **Events**
+2. **Events**  
+
+
 ![events](https://cloud.githubusercontent.com/assets/7700170/6969573/585f9f9c-d98d-11e4-875c-b2bf04ff4d42.png)
 
 3. **Projects**
