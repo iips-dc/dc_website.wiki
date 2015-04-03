@@ -1,15 +1,13 @@
 Welcome to the dc_website wiki!
 
-![doc](https://cloud.githubusercontent.com/assets/7700170/6980559/6916d2d6-da11-11e4-8cd7-ac54d70302a7.png)  
-    
-  
- 
+![doc](https://cloud.githubusercontent.com/assets/7700170/6980559/6916d2d6-da11-11e4-8cd7-ac54d70302a7.png)             
 
 
-  
 
- 
-  
+
+
+
+
 
 [HOME](https://github.com/iips-dc/dc_website/wiki) | [About Us](https://github.com/iips-dc/dc_website/wiki/About-Us) | [Dashboard](https://github.com/iips-dc/dc_website/wiki/Dashboard) |  [DC-Members](https://github.com/iips-dc/dc_website/wiki/DC-Members) | [Open-Source](https://github.com/iips-dc/dc_website/wiki/Open-Source) | [Projects](https://github.com/iips-dc/dc_website/wiki/Projects) | [Technical-Documentation](https://github.com/iips-dc/dc_website/wiki/Technical-Documentation)  
 ---------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------
