@@ -1,0 +1,25 @@
+## Login
+![login](https://cloud.githubusercontent.com/assets/7700170/6969304/35df449c-d98b-11e4-91ca-208a41b32020.png)
+
+## Dashboard   
+The dashboard can be viewed only after signing in.
+![dashboard1](https://cloud.githubusercontent.com/assets/7700170/6969537/0b2bea3c-d98d-11e4-8fc8-00048b348c27.png)
+
+## Subpages Of Dashboard
+1. **Knowledge Center**
+![knowledge center](https://cloud.githubusercontent.com/assets/7700170/6969553/358d9b2c-d98d-11e4-8b77-6714e17fade6.png)
+
+2. **Events**
+![events](https://cloud.githubusercontent.com/assets/7700170/6969573/585f9f9c-d98d-11e4-875c-b2bf04ff4d42.png)
+
+3. **Projects**
+![projects](https://cloud.githubusercontent.com/assets/7700170/6969605/818f2932-d98d-11e4-93bf-81f4babd38bf.png)
+
+4. **Publication**
+![publication](https://cloud.githubusercontent.com/assets/7700170/6969652/d9d60048-d98d-11e4-92ce-8b7f9b97378f.png)
+
+5. **Leave**
+![leave](https://cloud.githubusercontent.com/assets/7700170/6969700/3f875fe0-d98e-11e4-8636-bdfd53004cc4.png)
+
+6. **Infrastructure**
+![infrastructure](https://cloud.githubusercontent.com/assets/7700170/6969753/a0eab64c-d98e-11e4-87b6-fe71fa9bcf05.png)
